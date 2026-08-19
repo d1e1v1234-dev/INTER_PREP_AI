@@ -1,4 +1,4 @@
-const API_BASE = "interprep-ai-production-38e4.up.railway.app";
+const API_BASE = "https://interprep-ai-production-38e4.up.railway.app";
 
 let selectedType = null;
 let selectedDifficulty = null;
