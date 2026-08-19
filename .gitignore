@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv311/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# App-generated files
+backend/tts_outputs/
+backend/uploads/
+backend/__pycache__/
+
+# Database
+*.db
+*.sqlite3
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node (in case frontend ever gets a build step)
+node_modules/
